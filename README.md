@@ -6,7 +6,6 @@
 - double black beans
 
 - double pico
-- double corn
 - sour cream
 - lettuce
 - *guac sometimes if feeling ✨special✨
