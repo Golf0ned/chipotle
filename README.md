@@ -12,3 +12,6 @@
 - *guac sometimes if feeling ✨special✨
 - cheese
 
+## reminders
+- buy toilet paper
+
